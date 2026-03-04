@@ -1,99 +1,96 @@
-# 🌍 Country Explorer - Discover the World
+# 🌍 ExploreWorld: The Ultimate Country Guide
 
-A premium, feature-rich Flutter application for exploring information about countries around the globe. Built with **Clean Architecture** and **BLoC** for a scalable, robust, and maintainable codebase.
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
+[![Clean Architecture](https://img.shields.io/badge/Architecture-Clean-green?style=for-the-badge)](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+[![BLoC](https://img.shields.io/badge/State--Management-BLoC-blue?style=for-the-badge)](https://pub.dev/packages/flutter_bloc)
 
----
-
-## ✨ Features
-
-- 🔍 **Search Countries**: Find any country instantly with real-time search functionality.
-- 📋 **Detailed Information**: View comprehensive data including population, area, region, sub-region, and timezones.
-- ❤️ **Favorites System**: Save your favorite countries for quick offline access using local persistence.
-- 🌓 **Dynamic Theme Support**: Seamlessly switch between **Light Mode**, **Dark Mode**, or sync with your **System Settings**.
-- 📶 **Offline Support**: Favorites and previously loaded data are accessible even without an internet connection.
-- 🎨 **Modern UI/UX**: Clean, intuitive interface with Material 3 design and smooth animations.
+**ExploreWorld** is a premium, high-performance Flutter application designed to provide a world-class experience for discovering global information. Built with a focus on **Clean Architecture** and **Modern UI**, it features high-speed search, offline persistence, and a beautiful dynamic theme engine.
 
 ---
 
-## 📸 Screenshots
+## 🚀 Key Features
 
-| 🏠 Home (Light) | 🔍 Search (Dark) | 📊 Details (Light) |
+### 🌓 Night & Day Mode
+- **Smart Switching**: Seamlessly toggle between Light and Dark modes.
+- **System Sync**: Automatically matches your OS theme settings.
+- **Persistent Choice**: Remembers your preferred mode even after the app closes.
+
+### 🔍 Advanced Search
+- **Real-Time Filtering**: Find any country instantly as you type.
+- **Sorted Results**: Countries are automatically sorted alphabetically for easy discovery.
+
+### ❤️ Personal Favorites
+- **Offline Access**: Save countries to your favorites list for later viewing.
+- **Local Storage**: Uses a high-performance SQLite database (`sqflite`) for lightning-fast data retrieval without internet.
+
+### 📊 Deep Insights
+- **Key Stats**: View Population, Area, Region, and Sub-region.
+- **Global Context**: Explore unique timezones and regional details for every nation.
+
+---
+
+## 📸 App Showcase
+
+| 🏠 Home Screen | 🔍 Search Feature | 📊 Country Details |
 | :---: | :---: | :---: |
-| ![Home Light](screenshots/home_light.png) | ![Search Dark](screenshots/search_dark.png) | ![Details Light](screenshots/details_light.png) |
+| <img src="screenshots/home_light.png" width="200" alt="Home Light"> | <img src="screenshots/search_dark.png" width="200" alt="Search Dark"> | <img src="screenshots/details_light.png" width="200" alt="Details Light"> |
 
-| ❤️ Favorites (Dark) | ⚙️ Settings (Light) | 🌓 System Theme |
+| ❤️ Favorites List | ⚙️ App Settings | 🌓 Mode Switcher |
 | :---: | :---: | :---: |
-| ![Favorites Dark](screenshots/favorites_dark.png) | ![Settings Light](screenshots/settings_light.png) | ![System Theme](screenshots/theme_mode.png) |
+| <img src="screenshots/favorites_dark.png" width="200" alt="Favorites Dark"> | <img src="screenshots/settings_light.png" width="200" alt="Settings Light"> | <img src="screenshots/theme_mode.png" width="200" alt="Theme Switch"> |
 
-*(Note: Replace the images above with actual screenshots in the `screenshots/` directory)*
-
----
-
-## 🛠 Tech Stack
-
-- **Framework**: [Flutter](https://flutter.dev)
-- **State Management**: [flutter_bloc](https://pub.dev/packages/flutter_bloc)
-- **Dependency Injection**: [get_it](https://pub.dev/packages/get_it)
-- **Networking**: [http](https://pub.dev/packages/http)
-- **Local Database**: [sqflite](https://pub.dev/packages/sqflite) (for Favorites)
-- **Persistence**: [shared_preferences](https://pub.dev/packages/shared_preferences) (for Theme settings)
-- **Architecture**: Clean Architecture (Data, Domain, and Presentation Layers)
+> **Note**: To see these images, place your `.png` files in the `/screenshots` folder with the names shown above.
 
 ---
 
-## 🚀 Getting Started
+## 🛠 Built With
 
-### Prerequisites
+- **Core**: Flutter & Dart (SDK ^3.10.1)
+- **Architecture**: Domain-Driven Design (DDD) & Clean Architecture
+- **State Management**: `flutter_bloc` for predictable state changes.
+- **Data Persistence**: 
+  - `sqflite` (Relational Database for Favorites)
+  - `shared_preferences` (Persistent App Settings)
+- **Networking**: `http` for fetching real-time global data.
+- **Dependency Injection**: `get_it` for decoupling components.
 
-- Flutter SDK (latest version recommended)
-- Android Studio / VS Code with Flutter extension
-- An emulator or physical device
+---
 
-### Installation
+## 📂 Project Roadmap
 
-1. **Clone the repository:**
+```bash
+lib/
+├── core/               # Shared logic, Theme Cubit, & DB Helpers
+├── features/           # Modular Feature Folders
+│   └── country_list/   # Core Business Logic & UI
+│       ├── data/       # API & Local Data Sources
+│       ├── domain/     # Use Cases & Entities
+│       └── presentation/# BLoCs, Pages, & Widgets
+└── main.dart           # App Entry Point & Provider Setup
+```
+
+---
+
+## ⚙️ Setup & Installation
+
+1. **Clone the project**
    ```bash
-   git clone https://github.com/yourusername/country_explorer.git
-   cd country_explorer
+   git clone https://github.com/your-username/explore-world.git
    ```
-
-2. **Get dependencies:**
+2. **Install Dependencies**
    ```bash
    flutter pub get
    ```
-
-3. **Run the app:**
+3. **Run the App**
    ```bash
    flutter run
    ```
 
 ---
 
-## 🏗 Project Structure
+## 🤝 Let's Connect!
 
-```text
-lib/
-├── core/               # Shared logic, theme, constants, and database
-├── features/           # Feature-based modular structure
-│   └── country_list/   # Main feature handling list, search, favorites, and details
-│       ├── data/       # Repositories and data sources (API & DB)
-│       ├── domain/     # Entities and use cases (Business logic)
-│       └── presentation/# BLoC, UI Pages, and Widgets
-└── injection_container.dart # Dependency injection setup
-```
+Project developed with precision and care by **[Biruk](https://github.com/biruktadele)**. 
 
----
-
-## 🤝 Contributing
-
-Contributions are welcome! If you have suggestions for new features or improvements, feel free to open an issue or submit a pull request.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-Developed with ❤️ by [Biruk](https://github.com/biruktadele)
+Feel free to open an issue or pull request if you want to contribute to the project!
