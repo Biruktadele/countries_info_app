@@ -74,7 +74,7 @@ lib/
 
 1. **Clone the project**
    ```bash
-   git clone https://github.com/your-username/explore-world.git
+   https://github.com/Biruktadele/countries_info_app.git
    ```
 2. **Install Dependencies**
    ```bash
