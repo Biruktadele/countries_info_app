@@ -3,12 +3,21 @@ import 'package:country/features/country_list/presentation/widgets/country_card.
 import 'package:flutter/material.dart';
 
 class CountryList extends StatelessWidget {
-  final List<Country> countries;
+  final List<CountrySummary> countries;
 
   const CountryList({super.key, required this.countries});
 
   @override
   Widget build(BuildContext context) {
+    if (countries.isEmpty) {
+      return const Center(
+        child: Padding(
+          padding: EdgeInsets.all(20),
+          child: Text('No countries found.'),
+        ),
+      );
+    }
+
     return ListView.builder(
       shrinkWrap: true,
       physics: const NeverScrollableScrollPhysics(),
