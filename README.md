@@ -32,15 +32,13 @@
 
 ## 📸 App Showcase
 
-| 🏠 Home Screen | 🔍 Search Feature | 📊 Country Details |
+| 🏠 Home Screen |  Country Details | ❤️ Favorites List |
 | :---: | :---: | :---: |
-| <img src="screenshots/home_light.png" width="200" alt="Home Light"> | <img src="screenshots/search_dark.png" width="200" alt="Search Dark"> | <img src="screenshots/details_light.png" width="200" alt="Details Light"> |
+| <img src="https://github.com/Biruktadele/countries_info_app/blob/main/images/Screenshot_20260304_120150.jpg?raw=true" width="200" alt="Home"> | <img src="https://github.com/Biruktadele/countries_info_app/blob/main/images/Screenshot_20260304_120204.jpg?raw=true" width="200" alt="Details"> | <img src="https://github.com/Biruktadele/countries_info_app/blob/main/images/Screenshot_20260304_120236.jpg?raw=true" width="200" alt="Favorites"> |
 
-| ❤️ Favorites List | ⚙️ App Settings | 🌓 Mode Switcher |
-| :---: | :---: | :---: |
-| <img src="screenshots/favorites_dark.png" width="200" alt="Favorites Dark"> | <img src="screenshots/settings_light.png" width="200" alt="Settings Light"> | <img src="screenshots/theme_mode.png" width="200" alt="Theme Switch"> |
-
-> **Note**: To see these images, place your `.png` files in the `/screenshots` folder with the names shown above.
+| ⚙️ App Settings | 🌓 Night Mode |
+| :---: | :---: |
+| <img src="https://github.com/Biruktadele/countries_info_app/blob/main/images/Screenshot_20260304_120334.jpg?raw=true" width="200" alt="Settings"> | <img src="https://github.com/Biruktadele/countries_info_app/blob/main/images/Screenshot_20260304_120356.jpg?raw=true" width="200" alt="Night Mode"> |
 
 ---
 
